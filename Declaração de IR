@@ -1,1 +1,95 @@
+# 🦁 LION APP – Organizador de Imposto de Renda em Excel
+
+## 📌 Descrição do Projeto
+O **LION APP** é uma planilha desenvolvida em Excel com o objetivo de auxiliar pessoas físicas na organização das informações necessárias para a Declaração do Imposto de Renda (IRPF). A ferramenta centraliza dados do titular, informes de rendimentos bancários e registros mensais de receitas, facilitando o controle, conferência e preparação das informações para declaração anual.
+
+O projeto possui uma interface intuitiva, organizada em abas funcionais, simulando um aplicativo administrativo-financeiro.
+
+---
+
+## 🎯 Objetivos
+- Organizar informações pessoais do contribuinte
+- Centralizar informes de rendimentos bancários
+- Registrar entradas financeiras mensais
+- Facilitar a conferência de dados para o IRPF
+- Reduzir erros e retrabalho na declaração do imposto de renda
+- Proporcionar uma experiência simples e visual ao usuário
+
+---
+
+## 🗂️ Estrutura da Planilha
+
+### 1️⃣ Aba **TITULAR**
+Seção destinada ao cadastro dos dados do contribuinte, contendo:
+- Nome completo
+- CPF
+- Data de nascimento
+- Título de eleitor
+- Cônjuge
+- Endereço completo
+- CEP
+- Telefone e celular
+- E-mail
+- Informações sobre dependentes
+- Indicação de residente no exterior
+- Controle de alteração de entrega anterior
+
+---
+
+### 2️⃣ Aba **INFORMES**
+Seção dedicada aos informes de rendimentos bancários:
+- Cadastro de múltiplas instituições financeiras
+- Registro do valor atual por banco
+- Cálculo automático do total de rendimentos
+- Campo para anexar ou referenciar comprovantes (PDF)
+- Organização clara para conferência anual
+
+---
+
+### 3️⃣ Aba **NOTAS**
+Área destinada ao registro mensal de receitas:
+- Data do recebimento
+- Categoria da receita (freelance, CNPJ, holerite, etc.)
+- Valor recebido
+- Organização mês a mês
+- Base para conferência com informes bancários
+
+---
+
+## 🛠️ Funcionalidades
+- Interface visual com navegação por botões
+- Consolidação automática de valores
+- Organização por etapas do processo de declaração
+- Padronização de dados financeiros
+- Estrutura preparada para expansão futura
+
+---
+
+## 🧮 Tecnologias Utilizadas
+- Microsoft Excel / WPS Office
+- Fórmulas financeiras e lógicas
+- Validação de dados
+- Formatação condicional
+- Gráficos e organização visual
+
+---
+
+## ▶️ Como Utilizar
+1. Abra o arquivo **LION_APP.xlsx**
+2. Preencha os dados na aba **Titular**
+3. Registre os informes bancários na aba **Informes**
+4. Lance mensalmente as receitas na aba **Notas**
+5. Utilize os totais para conferência e apoio à declaração do IRPF
+
+---
+
+## 👤 Autor
+Joelson Pereira  
+
+---
+
+## ⚠️ Aviso Legal
+Este projeto **não substitui a orientação de um contador** ou profissional especializado.  
+Os dados inseridos são de responsabilidade do usuário e têm caráter organizacional.
+
 
